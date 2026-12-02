@@ -1,0 +1,38 @@
+{
+  "backend": "opensearch",
+  "config": {
+    "analyzer": "portuguese",
+    "bm25_b": 0.75,
+    "bm25_k1": 0.9,
+    "candidate_k": 100,
+    "mode": "reranked",
+    "rrf_k": 60,
+    "team_id": "equipe_02",
+    "title_boost": 1.0
+  },
+  "corpus_sha256": "11d03c09cc6fe841c328680a19f350a1155c8f7678329bd7f76413523313d76e",
+  "index": {
+    "dimension": 384,
+    "documents": 10000,
+    "index": "ri-equipe_02-semantico_v1-reranked-rrf_ponderado_lex0_7_dense1_3"
+  },
+  "models": {
+    "embedding": "intfloat/multilingual-e5-small",
+    "embedding_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "reranker": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "reranker_revision": "1427fd652930e4ba29e8149678df786c240d8825"
+  },
+  "queries_sha256": "e70c7b7abe3cc489b9d47092f31fbf00c416a2eaec7ecc192d31217ca32bd5f3",
+  "run_sha256": "a4c82fc9ac802ad34cf720be6d96af8b3efef7a5c8b580d2a458aafe32ed4fa4",
+  "server": {
+    "build_date": "2026-09-23T01:01:31.883915140Z",
+    "build_hash": "4ee42a94e87f66fbf1e62a9871b1b87f91e02472",
+    "build_snapshot": false,
+    "build_type": "tar",
+    "distribution": "opensearch",
+    "lucene_version": "10.5.1",
+    "minimum_index_compatibility_version": "2.0.0",
+    "minimum_wire_compatibility_version": "2.19.0",
+    "number": "3.9.0"
+  }
+}
