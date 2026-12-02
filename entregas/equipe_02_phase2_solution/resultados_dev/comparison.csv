@@ -1,0 +1,5 @@
+experiment,method,change,ndcg@10,recall@100,mrr@10
+semantico_v1,dense,baseline,0.8897512021738769,0.9666666666666667,0.875
+semantico_v1,rrf,baseline,0.8420619835714305,1.0,0.8333333333333334
+semantico_v1,reranked,baseline,0.9662378980226494,1.0,0.9555555555555556
+semantico_v1,reranked,rrf_ponderado_lex0.7_dense1.3,0.9710309917857153,1.0,0.961111111111111
